@@ -227,7 +227,9 @@ Please select at least one layer.
 ### Windows
 
 ```text
-C:\Program Files\Adobe\Adobe After Effects\Support Files\Scripts\
+C:\Program Files\Adobe\Adobe After Effects 2027\Support Files\Scripts
+Put script in here to dock
+C:\Program Files\Adobe\Adobe After Effects 2027\Support Files\Scripts\ScriptUI Panels
 ```
 
 ### Mac
